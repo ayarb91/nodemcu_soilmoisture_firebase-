@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELLabs | Moisture Monitor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+            <header>
+                <h1>Soil Moisture Monitor</h1>
+                <p class="brand">Project by <span>ELLabs</span></p>
+            </header>
+
+            <div class="display-section">
+                <div class="value-container">
+                    <span id="moisture-val">--</span>
+                    <span class="unit">Raw</span>
+                </div>
+                <div id="status-indicator" class="indicator">Connecting...</div>
+            </div>
+
+            <footer>
+                <p id="update-time">Last update: Just now</p>
+            </footer>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
